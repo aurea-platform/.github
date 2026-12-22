@@ -1,6 +1,6 @@
 ## Aurea Community
 
-[Ask a question](https://github.com/orgs/aurea-platform/discussions/categories/q-a) about a workflow or an installation, [suggest an improvement](https://github.com/orgs/aurea-platform/discussions/categories/ideas-feedback) or [show us what you’ve built](https://github.com/orgs/aurea-platform/discussions/categories/showcase).
+[Ask a question](https://github.com/orgs/aurea-platform/discussions/new?category=q-a) about a workflow or an installation, [suggest an improvement](https://github.com/orgs/aurea-platform/discussions/new?category=ideas-feedback) or [show us what you’ve built](https://github.com/orgs/aurea-platform/discussions/new?category=showcase).
 
 **[Browse all discussions →](https://github.com/orgs/aurea-platform/discussions)** · Możesz też pisać po polsku.
 
